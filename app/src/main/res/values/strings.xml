@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">TestCookies</string>
+
+    <string-array name="webview_urls">
+        <item>https://dev.app.vanguardpragueapp.cz/news/16</item>
+        <item>https://dev.app.vanguardpragueapp.cz/reservations/elevator</item>
+        <item>https://dev.app.vanguardpragueapp.cz/reservations/2</item>
+        <item>https://dev.app.vanguardpragueapp.cz/mobile/chat?userId=1</item>
+    </string-array>
+</resources>
